@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Landen Auto Poster</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: plain, honest, small personal tool
+   IDEA: a well-set one-page policy sheet
+   PICTURE: a phone with a video being posted
+   COLOUR and TYPE: black/white with TikTok pink + cyan accents; Schibsted Grotesk
+   LAYOUT: hero, then Terms and Privacy as calm text */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#111111);--ink:light-dark(#111111,#f2f2f2);--mute:light-dark(#555,#aaa);--pink:#fe2c55;--cyan:#25f4ee;--line:light-dark(#e5e5e5,#2a2a2a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Schibsted Grotesk",system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
+.wrap{max-width:1000px;margin:0 auto}
+h1,h2{line-height:1.05;text-wrap:balance;margin:0 0 14px}
+h1{font-size:clamp(34px,5vw,52px)}h2{font-size:32px}h3{font-size:19px;margin:26px 0 6px}
+p,li{max-width:70ch}
+a{color:var(--pink)}
+html{scroll-padding-top:24px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:40px;align-items:center}
+.nav{display:flex;gap:18px;flex-wrap:wrap;margin-top:22px}
+.nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;background:var(--ink);color:var(--bg);text-decoration:none;font-weight:700}
+.nav a+a{background:transparent;color:var(--ink);border:2px solid var(--ink)}
+.fig{position:relative;min-height:340px}
+.fig svg{position:absolute;inset:0;width:100%;height:100%}
+.lede{font-size:18px;color:var(--mute)}
+@media(max-width:600px){.hero{grid-template-columns:1fr}.fig{min-height:280px}}
+</style>
+<header class="band">
+ <div class="wrap hero">
+  <div>
+   <h1>Landen Auto Poster</h1>
+   <p class="lede">A personal tool that lets its owner, Landen Gray, post and schedule his own videos to his own TikTok account. It is not offered to the public and does not collect anyone else's data.</p>
+   <div class="nav"><a href="#terms">Terms of Service</a><a href="#privacy">Privacy Policy</a></div>
+  </div>
+  <div class="fig" aria-hidden="true">
+   <svg viewBox="0 0 400 340" preserveAspectRatio="xMidYMid meet">
+    <ellipse cx="200" cy="320" rx="120" ry="12" fill="currentColor" opacity=".12"/>
+    <rect x="132" y="22" width="150" height="290" rx="26" fill="#fe2c55"/>
+    <rect x="118" y="14" width="150" height="290" rx="26" fill="#25f4ee"/>
+    <rect x="124" y="18" width="150" height="290" rx="26" fill="#111"/>
+    <rect x="134" y="38" width="130" height="250" rx="14" fill="#222"/>
+    <polygon points="185,130 185,200 240,165" fill="#fff"/>
+    <rect x="150" y="240" width="98" height="10" rx="5" fill="#fe2c55"/>
+    <rect x="150" y="258" width="60" height="8" rx="4" fill="#555"/>
+    <circle cx="320" cy="90" r="34" fill="#fe2c55"/>
+    <path d="M305 92 l12 12 l20 -24" stroke="#fff" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+   </svg>
+  </div>
+ </div>
+</header>
+
+<style>
+.doc{border-top:1px solid var(--line)}
+.doc p,.doc li{color:var(--ink)}
+.small{color:var(--mute);font-size:14px}
+</style>
+<section class="band doc" id="terms">
+ <div class="wrap">
+  <h2>Terms of Service</h2>
+  <p class="small">Last updated December 3, 2026</p>
+  <h3>What this is</h3>
+  <p>Landen Auto Poster ("the app") is a personal tool run by Landen Gray in Daleville, Virginia. It connects to TikTok through TikTok's official Login Kit and Content Posting API so the owner can upload and publish videos to his own TikTok account.</p>
+  <h3>Who can use it</h3>
+  <p>The app is for the owner's personal use only. It is not sold, offered or made available to the public. Anyone who signs in must own the TikTok account they connect.</p>
+  <h3>Your content</h3>
+  <p>You keep all rights to videos and captions you post. You are responsible for making sure what you post follows TikTok's Terms of Service and Community Guidelines and does not break any law or anyone else's rights.</p>
+  <h3>TikTok's rules</h3>
+  <p>Use of the app is also subject to <a href="https://www.tiktok.com/legal/page/us/terms-of-service/en">TikTok's Terms of Service</a>. The app is not made, endorsed or sponsored by TikTok.</p>
+  <h3>No warranty</h3>
+  <p>The app is provided as is, without any warranty. The owner is not liable for failed posts, lost content or account issues caused by using it.</p>
+  <h3>Stopping use</h3>
+  <p>You can disconnect the app at any time from your TikTok settings under Security and permissions, then Manage app permissions. The owner can stop running the app at any time.</p>
+  <h3>Changes</h3>
+  <p>These terms may change. The date at the top shows the latest version.</p>
+ </div>
+</section>
+
+<section class="band doc" id="privacy">
+ <div class="wrap">
+  <h2>Privacy Policy</h2>
+  <p class="small">Last updated December 3, 2026</p>
+  <h3>What the app accesses</h3>
+  <ul>
+   <li>Basic TikTok profile info (open ID, display name, avatar), through the <code>user.info.basic</code> permission, to confirm which account is connected.</li>
+   <li>Permission to upload and publish videos (<code>video.upload</code>, <code>video.publish</code>), only when the account owner chooses to post.</li>
+  </ul>
+  <h3>How it is used</h3>
+  <p>This information is used only to post the owner's own videos to the owner's own account. It is never sold, shared with advertisers, or used for any other purpose.</p>
+  <h3>Storage</h3>
+  <p>Login tokens are held by the connection service (Composio) only as long as the account stays connected. Videos are sent to TikTok and are not kept by the app afterward.</p>
+  <h3>Third parties</h3>
+  <p>The app relies on TikTok and on Composio to handle the connection. Their own privacy policies apply to the data they handle.</p>
+  <h3>Your choices</h3>
+  <p>Disconnecting the app in TikTok's settings removes its access right away.</p>
+  <h3>Children</h3>
+  <p>The app is not meant for children under 13 and does not knowingly collect their information.</p>
+  <h3>Changes</h3>
+  <p>This policy may change. The date at the top shows the latest version.</p>
+ </div>
+</section>
+
+<footer class="band small" style="border-top:1px solid var(--line)">
+ <div class="wrap">Landen Auto Poster · Daleville, VA · Not affiliated with TikTok.</div>
+</footer>
+</body>
+</html>
